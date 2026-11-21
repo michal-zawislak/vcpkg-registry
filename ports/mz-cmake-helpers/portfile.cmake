@@ -5,7 +5,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO michal-zawislak/cmake-helpers
     REF "v${VERSION}"
-    SHA512 55e64eccb841a761cfc11d22ffeacaba29a31c316d1bf2afbe7aea62b8ec2834945b21f7bdeec704fdaa3227b18cd9d64388eb32540960a5445bf4b42084dc4e
+    SHA512 6f5071a398f3c6990e3eff093c72bde21d0ca5ae1497c09af376696fba1dbd76d0934cab8174bd9d28b91ea42fa5707758e8111d6bdf602bbd6bab81658d77b8
     HEAD_REF main
 )
 
