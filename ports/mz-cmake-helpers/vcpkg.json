@@ -1,6 +1,6 @@
 {
   "name": "mz-cmake-helpers",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Personal CMake helper scripts (host only, no target artifacts)",
   "homepage": "https://github.com/michal-zawislak/cmake-helpers",
   "license": "MIT"
