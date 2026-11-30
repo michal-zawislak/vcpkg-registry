@@ -5,15 +5,15 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO michal-zawislak/cmake-helpers
     REF "v${VERSION}"
-    SHA512 9ae60409fa5728d3c66a41d09025087498f0756c131f1ca68ab403c93ad8e29a320342e78b2cf0220bffc0a33abe097fcb2b61b7fcf880a124ccf19fbe37a7fa
-    HEAD_REF 9d8802876f9f59394bcfdba5e862e634587d35e9
+    SHA512 f1cb3fb8efff2dca4c7c00dc468deaa3db6db7c02697ef7a7b7b060fc6843c31c7990ab0e119c640c8af446b79cc38993a276bbc8271b160ec8526b0571f6376
+    HEAD_REF 890d0262c8e21c92f978360f02b9f1cc92fec19a
 )
 
-file(GLOB helper_scripts "${SOURCE_PATH}/*.cmake")
-if(NOT helper_scripts)
-    message(FATAL_ERROR "No *.cmake files found in ${SOURCE_PATH}")
+file(GLOB helper_files "${SOURCE_PATH}/*.cmake" "${SOURCE_PATH}/*.css")
+if(NOT helper_files)
+    message(FATAL_ERROR "No helper files found in ${SOURCE_PATH}")
 endif()
-file(INSTALL ${helper_scripts} DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
+file(INSTALL ${helper_files} DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
 
 file(WRITE "${CURRENT_PACKAGES_DIR}/share/${PORT}/${PORT}-config.cmake" [=[
 include_guard(GLOBAL)
