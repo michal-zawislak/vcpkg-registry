@@ -5,11 +5,11 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO michal-zawislak/cmake-helpers
     REF "v${VERSION}"
-    SHA512 f1cb3fb8efff2dca4c7c00dc468deaa3db6db7c02697ef7a7b7b060fc6843c31c7990ab0e119c640c8af446b79cc38993a276bbc8271b160ec8526b0571f6376
-    HEAD_REF 890d0262c8e21c92f978360f02b9f1cc92fec19a
+    SHA512 147f6c8aa66fcfeb78bebb09757059a6dd49c87f04e9be3bc89ea70356483d0f14a2a22239988074fe6a37a4aaeaf83eddaba74b60f72ce76c57f94cbb056655
+    HEAD_REF 1c68c15b48281fa13bb7f4f4482d259fb852be78
 )
 
-file(GLOB helper_files "${SOURCE_PATH}/*.cmake" "${SOURCE_PATH}/*.css")
+file(GLOB helper_files "${SOURCE_PATH}/*.cmake" "${SOURCE_PATH}/*.css" "${SOURCE_PATH}/*.in")
 if(NOT helper_files)
     message(FATAL_ERROR "No helper files found in ${SOURCE_PATH}")
 endif()
