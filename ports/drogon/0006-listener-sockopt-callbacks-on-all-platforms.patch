@@ -1,0 +1,20 @@
+diff --git a/lib/src/ListenerManager.cc b/lib/src/ListenerManager.cc
+--- a/lib/src/ListenerManager.cc
++++ b/lib/src/ListenerManager.cc
+@@ -190,6 +190,16 @@ void ListenerManager::createListeners(
+                 serverPtr->enableSSL(std::move(policy));
+             }
+             serverPtr->setIoLoops(ioLoops);
++            if (beforeListenSetSockOptCallback_)
++            {
++                serverPtr->setBeforeListenSockOptCallback(
++                    beforeListenSetSockOptCallback_);
++            }
++            if (afterAcceptSetSockOptCallback_)
++            {
++                serverPtr->setAfterAcceptSockOptCallback(
++                    afterAcceptSetSockOptCallback_);
++            }
+             servers_.push_back(serverPtr);
+         }
+     }

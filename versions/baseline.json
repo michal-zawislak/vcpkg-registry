@@ -1,5 +1,9 @@
 {
   "default": {
+    "drogon": {
+      "baseline": "1.9.14",
+      "port-version": 1
+    },
     "mz-cmake-helpers": {
       "baseline": "0.3.1",
       "port-version": 0
