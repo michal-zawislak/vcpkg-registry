@@ -1,0 +1,4 @@
+dxfio provides CMake targets:
+
+  find_package(dxfio CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE dxfio::dxfio)

@@ -1,0 +1,17 @@
+{
+  "name": "dxfio",
+  "version": "0.2.0",
+  "description": "Reads and writes DXF drawings, ASCII and binary, of every release from R10 to R2018",
+  "homepage": "https://github.com/cadsmith/dxfio",
+  "license": "MIT",
+  "dependencies": [
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ]
+}
